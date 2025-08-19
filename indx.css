@@ -1,0 +1,132 @@
+ * {
+   font-family: "Federant", serif;
+   font-weight: 600;
+   font-style: normal;
+   font-size: medium;
+ }
+
+ body {
+   background-color: rgb(115, 113, 99);
+ }
+
+
+ .bgc {
+   background-color: rgb(78, 69, 61);
+ }
+
+ .btnAll {
+   background-color: #ddd;
+   border: none;
+   color: black;
+   padding: 16px 32px;
+   text-align: center;
+   font-size: 16px;
+   margin: 4px 2px;
+   transition: 0.3s;
+ }
+
+ btnAll :hover {
+   background-color: #121312;
+   color: white;
+ }
+
+
+ .hover-underline {
+   font-size: 50px;
+   color: rgb(86, 85, 85);
+ }
+
+ .hover-underline {
+   font-size: 2rem;
+   color: #ffffff;
+   position: relative;
+   display: inline-block;
+ }
+
+ .hover-underline::after,
+ .hover-underline::before {
+   content: '';
+   position: absolute;
+   width: 100%;
+   height: 2px;
+   background: linear-gradient(to right, #f6f3f3, #4d4f4f);
+   bottom: -5px;
+   left: 0;
+   transform: scaleX(0);
+   transform-origin: right;
+   transition: transform 0.4s ease-out;
+ }
+
+ .hover-underline::before {
+   top: -5px;
+   transform-origin: left;
+ }
+
+ .hover-underline:hover::after,
+ .hover-underline:hover::before {
+   transform: scaleX(1);
+ }
+
+
+
+ .nav2 {
+  box-shadow: inset;
+   padding: 20px;
+   border: solid rgb(90, 89, 89);
+   border-radius: 30%;
+   background-color: rgba(140, 136, 136, 0.9);
+
+ }
+
+ .liul {
+   font-weight: 30px;
+   color: rgb(90, 89, 89);
+
+ }
+
+ .hero-section {
+   height: 100vh;
+   background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover no-repeat;
+   position: relative;
+ }
+
+ .hero-section::after {
+   content: "";
+   position: absolute;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background: rgba(0, 0, 0, 0.5);
+ }
+
+ .hero-section .container {
+   position: relative;
+   z-index: 2;
+ }
+
+ .animate-fade {
+   opacity: 0;
+   transform: translateY(20px);
+   transition: all 0.8s ease;
+ }
+
+ .animate-fade.show {
+   opacity: 1;
+   transform: translateY(0);
+ }
+
+ .animate-fade-delay {
+   opacity: 0;
+   transform: translateY(20px);
+   transition: all 1s ease 0.3s;
+ }
+
+ .animate-fade-delay.show {
+   opacity: 1;
+   transform: translateY(0);
+ }
+
+ .contact {
+   background-color: rgba(173, 173, 167, 0.722);
+ }
